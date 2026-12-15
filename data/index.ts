@@ -94,7 +94,7 @@ export const projects = [
 		des: 'A simple website for "GigiHesse" to learn more about him and what he does',
 		img: "/gighesse_site.svg",
 		iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/next.svg"],
-		// TODO: jouter le repo a vercel pour avoir un nouveau lien valide 
+		// TODO: jouter le repo a vercel pour avoir un nouveau lien valide
 		link: "https://github.com/Mathieux83/gigihesse2.0",
 	},
 	{

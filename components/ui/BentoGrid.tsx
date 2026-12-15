@@ -48,8 +48,22 @@ export const BentoGridItem = ({
 	titleClassName?: string;
 	spareImg?: string;
 }) => {
-	const leftLists = [" ", "JavaScript", "ReactJS", "Express", "Typescript", "Rust",];
-	const rightLists = [ "Tailwind CSS", "MongoDB", "VueJS",  "GraphQL", "Python", " ",];
+	const leftLists = [
+		" ",
+		"JavaScript",
+		"ReactJS",
+		"Express",
+		"Typescript",
+		"Rust",
+	];
+	const rightLists = [
+		"Tailwind CSS",
+		"MongoDB",
+		"VueJS",
+		"GraphQL",
+		"Python",
+		" ",
+	];
 
 	const [textToCopy] = useState("car.math@live.fr");
 	const [copied, setCopied] = useState(false);

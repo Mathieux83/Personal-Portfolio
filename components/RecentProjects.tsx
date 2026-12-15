@@ -22,8 +22,10 @@ const RecentProjects = () => {
 					<div key={id}>
 						<div className="h-full flex w-full ">
 							<CardContainer className="inter-var md:mt-50 mt-30">
-								<CardBody className="relative group/card hover:shadow-2xl hover:shadow-emerald-500/10 bg-[url('/bg.png')] bg-cover
-								 border-white/10 w-full h-full rounded-xl p-6 border flex flex-col -mb-30 -mt-30 md:-mb-45 md:-mt-45 ">
+								<CardBody
+									className="relative group/card hover:shadow-2xl hover:shadow-emerald-500/10 bg-[url('/bg.png')] bg-cover
+								 border-white/10 w-full h-full rounded-xl p-6 border flex flex-col -mb-30 -mt-30 md:-mb-45 md:-mt-45 "
+								>
 									<CardItem
 										translateZ="50"
 										className="font-bold text-xl lg:text-2xl line-clamp-2 min-h-16"

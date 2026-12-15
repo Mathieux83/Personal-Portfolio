@@ -2,7 +2,7 @@ import { cn } from "@/lib/utils";
 
 export function GridBackground() {
 	return (
-		<div className='absolute top-0 left-0 flex h-screen w-full items-center justify-center bg-black-100'>
+		<div className="absolute top-0 left-0 flex h-screen w-full items-center justify-center bg-black-100">
 			<div
 				className={cn(
 					"absolute inset-0",
@@ -12,7 +12,7 @@ export function GridBackground() {
 				)}
 			/>
 			{/* Radial gradient for the container to give a faded look */}
-			<div className='pointer-events-none absolute inset-0 flex items-center justify-center mask-[radial-gradient(ellipse_at_center,transparent_15%,black)] bg-black-100'></div>
+			<div className="pointer-events-none absolute inset-0 flex items-center justify-center mask-[radial-gradient(ellipse_at_center,transparent_15%,black)] bg-black-100"></div>
 		</div>
 	);
 }

@@ -9,12 +9,12 @@ export default function Providers({ children }: { children: React.ReactNode }) {
 
 	return (
 		<ThemeProvider
-			attribute='class'
-			defaultTheme='dark'
+			attribute="class"
+			defaultTheme="dark"
 			enableSystem={true}
 			disableTransitionOnChange
 			forcedTheme={!mounted ? undefined : undefined}
-			storageKey='theme'
+			storageKey="theme"
 		>
 			{children}
 		</ThemeProvider>

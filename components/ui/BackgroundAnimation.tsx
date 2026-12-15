@@ -104,21 +104,21 @@ export const BackgroundGradientAnimation = ({
 				containerClassName,
 			)}
 		>
-			<svg className='hidden' aria-label='svg_hidden'>
+			<svg className="hidden" aria-label="svg_hidden">
 				<defs>
-					<filter id='blurMe'>
+					<filter id="blurMe">
 						<feGaussianBlur
-							in='SourceGraphic'
-							stdDeviation='10'
-							result='blur'
+							in="SourceGraphic"
+							stdDeviation="10"
+							result="blur"
 						/>
 						<feColorMatrix
-							in='blur'
-							mode='matrix'
-							values='1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -8'
-							result='goo'
+							in="blur"
+							mode="matrix"
+							values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -8"
+							result="goo"
 						/>
-						<feBlend in='SourceGraphic' in2='goo' />
+						<feBlend in="SourceGraphic" in2="goo" />
 					</filter>
 				</defs>
 			</svg>

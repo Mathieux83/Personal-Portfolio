@@ -25,14 +25,14 @@ export default function LanguageSwitcher() {
 
 	return (
 		<div
-			role='group'
-			className='relative flex items-center gap-1 p-1 rounded-full bg-black-100 border border-slate-700 backdrop-blur-lg'
+			role="group"
+			className="relative flex items-center gap-1 p-1 rounded-full bg-black-100 border border-slate-700 backdrop-blur-lg"
 			onMouseEnter={() => setIsHovered(true)}
 			onMouseLeave={() => setIsHovered(false)}
 		>
 			{/* English Button */}
 			<button
-				type='button'
+				type="button"
 				onClick={() => switchLocale("en")}
 				disabled={isPending}
 				className={`
@@ -44,14 +44,14 @@ export default function LanguageSwitcher() {
 					}
 					${isPending ? "opacity-50 cursor-not-allowed" : "cursor-pointer"}
 				`}
-				aria-label='Switch to English'
+				aria-label="Switch to English"
 			>
-				<span className='relative z-10 flex items-center gap-1'>EN</span>
+				<span className="relative z-10 flex items-center gap-1">EN</span>
 			</button>
 
 			{/* French Button */}
 			<button
-				type='button'
+				type="button"
 				onClick={() => switchLocale("fr")}
 				disabled={isPending}
 				className={`
@@ -63,14 +63,14 @@ export default function LanguageSwitcher() {
 					}
 					${isPending ? "opacity-50 cursor-not-allowed" : "cursor-pointer"}
 				`}
-				aria-label='Passer au Français'
+				aria-label="Passer au Français"
 			>
-				<span className='relative z-10 flex items-center gap-1'>FR</span>
+				<span className="relative z-10 flex items-center gap-1">FR</span>
 			</button>
 
 			{/* Animated glow effect on hover */}
 			{isHovered && (
-				<div className='absolute inset-0 rounded-full bg-linear-to-r from-purple-500/20 to-cyan-500/20 blur-xl animate-pulse' />
+				<div className="absolute inset-0 rounded-full bg-linear-to-r from-purple-500/20 to-cyan-500/20 blur-xl animate-pulse" />
 			)}
 		</div>
 	);
