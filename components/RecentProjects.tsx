@@ -17,31 +17,32 @@ const RecentProjects = () => {
 			/>
 			{/* A selection of <span className='text-rose-300 '>Recent Projects</span> */}
 			{/* </h1> */}
-			<div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10 max-w-6xl mx-auto px-4">
+			<div className="grid grid-cols-1 md:grid-cols-2 md:gap-8 md:mt-10 max-w-6xl md:mx-auto px-4">
 				{projects.map(({ id, img, iconLists, link }) => (
 					<div key={id}>
-						<div className="h-full flex w-full">
-							<CardContainer className="inter-var ">
-								<CardBody className="relative group/card hover:shadow-2xl hover:shadow-emerald-500/10 bg-[url('/bg.png')] bg-cover border-white/10 w-full h-full rounded-xl p-6 border flex flex-col">
+						<div className="h-full flex w-full ">
+							<CardContainer className="inter-var md:mt-50 mt-30">
+								<CardBody className="relative group/card hover:shadow-2xl hover:shadow-emerald-500/10 bg-[url('/bg.png')] bg-cover
+								 border-white/10 w-full h-full rounded-xl p-6 border flex flex-col -mb-30 -mt-30 md:-mb-45 md:-mt-45 ">
 									<CardItem
 										translateZ="50"
-										className="font-bold text-xl lg:text-2xl line-clamp-2 min-h-[4rem]"
+										className="font-bold text-xl lg:text-2xl line-clamp-2 min-h-16"
 									>
 										<div>{t(`project${id}.title`)}</div>
 									</CardItem>
 									<CardItem
 										// as='p'
 										translateZ="60"
-										className="text-base mt-2 lg:text-lg font-light line-clamp-3 min-h-[5.25rem]"
+										className="text-base mt-2 lg:text-lg font-light line-clamp-3 min-h-21"
 									>
 										<div>{t(`project${id}.description`)}</div>
 									</CardItem>
 									<CardItem translateZ="100" className="w-full mt-4">
-										<div className="relative w-full aspect-[16/10] overflow-hidden rounded-xl">
+										<div className="relative w-full aspect-16/10 overflow-hidden rounded-xl">
 											<Image
 												src={img}
 												fill
-												className="object-cover group-hover/card:shadow-xl"
+												className="object-fill group-hover/card:shadow-xl"
 												alt="thumbnail"
 											/>
 										</div>

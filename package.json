@@ -40,5 +40,9 @@
 		"baseline-browser-mapping": "^2.10.10",
 		"tailwindcss": "^4",
 		"typescript": "^5"
+	},
+	"allowScripts": {
+		"@swc/core@1.16.31": true,
+		"@parcel/watcher@2.6.0": true
 	}
 }
