@@ -74,19 +74,43 @@ export const gridItems = [
 export const projects = [
 	{
 		id: 1,
-		title: "GigiHesse 2.0 - Website",
-		des: 'A simple site for "GigiHesse" and learn more about him and what he does',
-		img: "/gighesse_site.svg",
-		iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/next.svg"],
-		link: "https://gigihesse.com",
+		title: "LivePaper - Animated Wallpaper for Windows",
+		des: "Animated wallpaper app for Windows built in Rust: library, rotation, smart pause on fullscreen and system tray integration",
+		img: "/livepaper.png",
+		iconLists: ["/rust.svg"],
+		link: "https://github.com/Mathieux83/LivePaper/releases/tag/v0.3.0",
 	},
 	{
 		id: 2,
+		title: "anime-sama-cli-api - Python CLI",
+		des: "Terminal application to download anime in VOSTFR and/or VF from anime-sama, published on PyPI",
+		img: "/anime-sama.png",
+		iconLists: ["/python.svg"],
+		link: "https://github.com/Mathieux83/anime-sama_api",
+	},
+	{
+		id: 3,
+		title: "Liste-Courses - Web Application",
+		des: "Web application to manage and organize shopping lists",
+		img: "/p2.svg",
+		iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/js.svg", "/pwa.svg"],
+		link: "https://github.com/Mathieux83/Liste-Courses",
+	},
+	{
+		id: 4,
+		title: "GigiHesse 2.0 - Website",
+		des: 'A simple website for "GigiHesse" to learn more about him and what he does',
+		img: "/gighesse_site.svg",
+		iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/next.svg"],
+		link: "https://github.com/Mathieux83/gigihesse2.0",
+	},
+	{
+		id: 5,
 		title: "ListMe - PWA Application",
 		des: "Simplify your shopping with an all-in-one shopping list management PWA app",
 		img: "/ListMe.svg",
 		iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/js.svg", "/pwa.svg"],
-		link: "https://listme.fr",
+		link: "https://github.com/Mathieux83/ListMe",
 	},
 ];
 
@@ -98,38 +122,6 @@ export const testimonials = [
 		name: "GigiHesse",
 		title: "Artist - Independent",
 		img: "/gigi.svg",
-	},
-	{
-		id: 2,
-		quote:
-			"Working with Mathieux was an exceptional experience. His creativity and attention to detail brought our project to life well beyond our expectations. Always attentive and responsive, he is a true trusted partner.",
-		name: "Sophie Martin",
-		title: "Responsable Communication chez Nova Créations",
-		img: "/sophie.svg",
-	},
-	{
-		id: 3,
-		quote:
-			"Mathieux is a highly skilled developer who not only understands technical challenges but also provides innovative solutions. His ability to adapt and deliver on time makes him an invaluable asset to any project.",
-		name: "David Thompson",
-		title: "Project Manager at BrightTech Solutions",
-		img: "/david.svg",
-	},
-	{
-		id: 4,
-		quote:
-			"We collaborated with Mathieux on the redesign of our platform. His rigor, professionalism and availability greatly contributed to the success of the project.",
-		name: "Karim Benali",
-		title: "CTO de StartUp Innov",
-		img: "/karim.svg",
-	},
-	{
-		id: 5,
-		quote:
-			"Working with Mathieux was seamless from start to finish. His enthusiasm, problem-solving mindset, and technical knowledge made the whole process smooth and efficient.",
-		name: "Emily Rodriguez",
-		title: "CEO of Visionary Web Agency",
-		img: "/emily.svg",
 	},
 ];
 
@@ -170,21 +162,21 @@ export const workExperience = [
 	{
 		id: 1,
 		title: "Full-Stack Developer",
-		desc: "Making complet project from scratch to deployment and maintenance.",
+		desc: "Building complete projects from scratch to deployment and maintenance.",
 		className: "md:col-span-2",
 		thumbnail: "/exp1.svg",
 	},
 	{
 		id: 2,
 		title: "Mobile App Dev - PWA Tech",
-		desc: "Designed and developed mobile app for both iOS & Android platforms using React Native and PWA.",
+		desc: "Designed and developed progressive web apps (PWA) for mobile and desktop.",
 		className: "md:col-span-2", // change to md:col-span-2
 		thumbnail: "/exp2.svg",
 	},
 	{
 		id: 3,
 		title: "Freelance App Dev Project",
-		desc: "Led the dev of a mobile app for a client, from initial concept to deployment on app stores.",
+		desc: "Led the development of a web application for a client, from initial concept to deployment.",
 		className: "md:col-span-2", // change to md:col-span-2
 		thumbnail: "/exp3.svg",
 	},
@@ -209,5 +201,11 @@ export const socialMedia = [
 		title: "Discord",
 		img: "/discord.svg",
 		link: "https://discord.com/users/480428304390684704",
+	},
+	{
+		id: 3,
+		title: "Facebook",
+		img: "/facebook.svg",
+		link: "https://www.facebook.com/profile.php?id=61578383736666",
 	},
 ];
