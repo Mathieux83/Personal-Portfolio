@@ -17,22 +17,22 @@ const RecentProjects = () => {
 			/>
 			{/* A selection of <span className='text-rose-300 '>Recent Projects</span> */}
 			{/* </h1> */}
-			<div className="flex flex-wrap items-stretch justify-center p-4 gap-8 mt-10">
+			<div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10 max-w-6xl mx-auto px-4">
 				{projects.map(({ id, img, iconLists, link }) => (
 					<div key={id}>
-						<div className="h-full flex sm:w-96 w-[80vw]">
+						<div className="h-full flex w-full">
 							<CardContainer className="inter-var ">
 								<CardBody className="relative group/card hover:shadow-2xl hover:shadow-emerald-500/10 bg-[url('/bg.png')] bg-cover border-white/10 w-full h-full rounded-xl p-6 border flex flex-col">
 									<CardItem
 										translateZ="50"
-										className="font-bold lg:text-xl md:text-md text-base line-clamp-2 min-h-[3.5rem]"
+										className="font-bold text-xl lg:text-2xl line-clamp-2 min-h-[4rem]"
 									>
 										<div>{t(`project${id}.title`)}</div>
 									</CardItem>
 									<CardItem
 										// as='p'
 										translateZ="60"
-										className="text-sm mt-2 lg:text-lg lg:font-normal font-light line-clamp-3 min-h-[4.5rem]"
+										className="text-base mt-2 lg:text-lg font-light line-clamp-3 min-h-[5.25rem]"
 									>
 										<div>{t(`project${id}.description`)}</div>
 									</CardItem>
