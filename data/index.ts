@@ -74,19 +74,36 @@ export const gridItems = [
 export const projects = [
 	{
 		id: 1,
-		title: "GigiHesse 2.0 - Website",
-		des: 'A simple site for "GigiHesse" and learn more about him and what he does',
-		img: "/gighesse_site.svg",
-		iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/next.svg"],
-		link: "https://gigihesse.com",
+		title: "LivePaper - Animated Wallpaper for Windows",
+		des: "Animated wallpaper app for Windows built in Rust: library, rotation, smart pause on fullscreen and system tray integration",
+		img: "/livepaper.svg",
+		iconLists: ["/rust.svg"],
+		link: "https://github.com/Mathieux83/LivePaper/releases/tag/v0.3.0",
 	},
 	{
 		id: 2,
+		title: "anime-sama-cli-api - Python CLI",
+		des: "Terminal application to download anime in VOSTFR and/or VF from anime-sama, published on PyPI",
+		img: "/anime-sama.svg",
+		iconLists: ["/python.svg"],
+		link: "https://pypi.org/project/anime-sama-cli-api/",
+	},
+	{
+		id: 3,
+		title: "GigiHesse 2.0 - Website",
+		des: 'A simple website for "GigiHesse" to learn more about him and what he does',
+		img: "/gighesse_site.svg",
+		iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/next.svg"],
+		// TODO: jouter le repo a vercel pour avoir un nouveau lien valide
+		link: "https://github.com/Mathieux83/gigihesse2.0",
+	},
+	{
+		id: 4,
 		title: "ListMe - PWA Application",
 		des: "Simplify your shopping with an all-in-one shopping list management PWA app",
 		img: "/ListMe.svg",
 		iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/js.svg", "/pwa.svg"],
-		link: "https://listme.fr",
+		link: "https://liste-courses-dusky.vercel.app",
 	},
 ];
 
@@ -170,21 +187,21 @@ export const workExperience = [
 	{
 		id: 1,
 		title: "Full-Stack Developer",
-		desc: "Making complet project from scratch to deployment and maintenance.",
+		desc: "Building complete projects from scratch to deployment and maintenance.",
 		className: "md:col-span-2",
 		thumbnail: "/exp1.svg",
 	},
 	{
 		id: 2,
 		title: "Mobile App Dev - PWA Tech",
-		desc: "Designed and developed mobile app for both iOS & Android platforms using React Native and PWA.",
+		desc: "Designed and developed progressive web apps (PWA) for mobile and desktop.",
 		className: "md:col-span-2", // change to md:col-span-2
 		thumbnail: "/exp2.svg",
 	},
 	{
 		id: 3,
 		title: "Freelance App Dev Project",
-		desc: "Led the dev of a mobile app for a client, from initial concept to deployment on app stores.",
+		desc: "Led the development of a web application for a client, from initial concept to deployment.",
 		className: "md:col-span-2", // change to md:col-span-2
 		thumbnail: "/exp3.svg",
 	},
@@ -209,5 +226,11 @@ export const socialMedia = [
 		title: "Discord",
 		img: "/discord.svg",
 		link: "https://discord.com/users/480428304390684704",
+	},
+	{
+		id: 3,
+		title: "Facebook",
+		img: "/facebook.svg",
+		link: "https://www.facebook.com/profile.php?id=61578383736666",
 	},
 ];

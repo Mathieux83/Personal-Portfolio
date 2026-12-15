@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 import {
 	motion,
@@ -23,13 +22,12 @@ export function Button({
 }: {
 	borderRadius?: string;
 	children: React.ReactNode;
-	as?: any;
+	as?: React.ElementType;
 	containerClassName?: string;
 	borderClassName?: string;
 	duration?: number;
 	className?: string;
-	[key: string]: any;
-}) {
+} & React.ButtonHTMLAttributes<HTMLButtonElement>) {
 	return (
 		<Component
 			className={cn(
@@ -42,10 +40,10 @@ export function Button({
 			{...otherProps}
 		>
 			<div
-				className='absolute inset-0'
+				className="absolute inset-0"
 				style={{ borderRadius: `calc(${borderRadius} * 0.96)` }}
 			>
-				<MovingBorder duration={duration} rx='30%' ry='30%'>
+				<MovingBorder duration={duration} rx="30%" ry="30%">
 					<div
 						className={cn(
 							"h-50 w-50 bg-[radial-gradient(#FF5454_40%,transparent_60%)] opacity-[0.8]",
@@ -81,9 +79,8 @@ export const MovingBorder = ({
 	duration?: number;
 	rx?: string;
 	ry?: string;
-	[key: string]: any;
-}) => {
-	const pathRef = useRef<any>(null);
+} & Omit<React.SVGProps<SVGSVGElement>, "children" | "rx" | "ry">) => {
+	const pathRef = useRef<SVGRectElement>(null);
 	const progress = useMotionValue<number>(0);
 
 	useAnimationFrame((time) => {
@@ -108,17 +105,18 @@ export const MovingBorder = ({
 	return (
 		<>
 			<svg
-				xmlns='http://www.w3.org/2000/svg'
-				preserveAspectRatio='none'
-				className='absolute h-full w-full'
-				width='100%'
-				height='100%'
+				aria-hidden="true"
+				xmlns="http://www.w3.org/2000/svg"
+				preserveAspectRatio="none"
+				className="absolute h-full w-full"
+				width="100%"
+				height="100%"
 				{...otherProps}
 			>
 				<rect
-					fill='none'
-					width='100%'
-					height='100%'
+					fill="none"
+					width="100%"
+					height="100%"
 					rx={rx}
 					ry={ry}
 					ref={pathRef}

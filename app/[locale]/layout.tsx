@@ -2,14 +2,25 @@ import type { Metadata } from "next";
 import "../globals.css";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages } from "next-intl/server";
+import { getMessages, getTranslations } from "next-intl/server";
 import { locales } from "@/i18n";
 import Provider from "../provider";
 
-export const metadata: Metadata = {
-	title: "Mathieux's Portfolio",
-	description: "Modern & Minimalist Next.js Portfolio",
-};
+export async function generateMetadata({
+	params,
+}: {
+	params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+	const { locale } = await params;
+	const t = await getTranslations({ locale, namespace: "meta" });
+	return {
+		title: t("title"),
+		description: t("description"),
+		icons: {
+			icon: [{ url: "/mdev83.svg", type: "image/svg+xml" }],
+		},
+	};
+}
 
 export function generateStaticParams() {
 	return locales.map((locale) => ({ locale }));
@@ -34,7 +45,7 @@ export default async function RootLayout({
 
 	return (
 		<html lang={locale} suppressHydrationWarning={true}>
-			<body className=''>
+			<body className="">
 				<NextIntlClientProvider locale={locale} messages={messages}>
 					<Provider>{children}</Provider>
 				</NextIntlClientProvider>

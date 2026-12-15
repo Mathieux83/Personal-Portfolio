@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
 import React, {
@@ -70,6 +69,7 @@ export const CardContainer = ({
 					perspective: "1000px",
 				}}
 			>
+				{/* biome-ignore lint/a11y/noStaticElementInteractions: effet 3D décoratif au survol (tilt), aucun contenu interactif — les enfants restent accessibles normalement */}
 				<div
 					ref={containerRef}
 					onMouseEnter={handleMouseEnter}
@@ -121,7 +121,10 @@ export const CardItem = React.forwardRef<
 		rotateX?: number | string;
 		rotateY?: number | string;
 		rotateZ?: number | string;
-	} & Record<string, any>
+	} & Omit<
+		React.AnchorHTMLAttributes<HTMLAnchorElement>,
+		"className" | "children"
+	>
 >(
 	(
 		{

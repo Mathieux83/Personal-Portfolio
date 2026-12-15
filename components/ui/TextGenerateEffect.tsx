@@ -31,12 +31,19 @@ export const TextGenerateEffect = ({
 	}, [animate, filter, duration]);
 
 	const renderWords = () => {
+		// Clé stable par occurrence du mot (le texte est statique, jamais réordonné)
+		const occurrences = new Map<string, number>();
+		const wordsWithKeys = wordsArray.map((word) => {
+			const occurrence = occurrences.get(word) ?? 0;
+			occurrences.set(word, occurrence + 1);
+			return { word, key: `${word}-${occurrence}` };
+		});
 		return (
 			<motion.div ref={scope}>
-				{wordsArray.map((word, idx: any) => {
+				{wordsWithKeys.map(({ word, key }, idx) => {
 					return (
 						<motion.span
-							key={word + idx}
+							key={key}
 							className={`${idx > 3 ? "text-rose-300" : "text-white"}  opacity-0`}
 							style={{
 								filter: filter ? "blur(10px)" : "none",
@@ -52,8 +59,8 @@ export const TextGenerateEffect = ({
 
 	return (
 		<div className={cn("font-bold", className)}>
-			<div className='my-4'>
-				<div className=' dark:text-white text-black  leading-snug tracking-wide'>
+			<div className="my-4">
+				<div className=" dark:text-white text-black  leading-snug tracking-wide">
 					{renderWords()}
 				</div>
 			</div>

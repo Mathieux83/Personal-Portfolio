@@ -14,11 +14,12 @@
 		"cta": "Voir mes Travaux"
 	},
 	"cv": {
-		"discover": "Tu veux en savoir plus sur moi ?",
+		"discover": "Vous voulez en savoir plus sur moi ?",
 		"title": "Mon CV",
 		"description": "Découvrez mon parcours professionnel et mes compétences",
 		"download": "Télécharger le CV",
-		"button": "Regarde mon CV"
+		"button": "Voir mon CV",
+		"home": "Accueil"
 	},
 	"grid": {
 		"item1": {
@@ -32,7 +33,7 @@
 			"description": "J'essaie constamment d'apprendre"
 		},
 		"item4": {
-			"title": "Passionné de technologie avec une passion pour le développement."
+			"title": "Passionné de technologie et de développement."
 		},
 		"item5": {
 			"title": "J'essaie toujours de nouvelles fonctionnalités dans un Playground",
@@ -46,11 +47,20 @@
 	},
 	"projects": {
 		"title": "Une petite sélection de projets récents",
+		"check": "Voir le projet",
 		"project1": {
+			"title": "LivePaper - Fond d'écran animé pour Windows",
+			"description": "Application de fond d'écran animé pour Windows développée en Rust."
+		},
+		"project2": {
+			"title": "anime-sama-cli-api - CLI Python",
+			"description": "Application en terminal pour télécharger des animes depuis anime-sama, publiée sur PyPI"
+		},
+		"project3": {
 			"title": "GigiHesse 2.0 - Site Web",
 			"description": "Un site simple pour \"GigiHesse\" pour en savoir plus sur lui et ce qu'il fait"
 		},
-		"project2": {
+		"project4": {
 			"title": "ListMe - Application PWA",
 			"description": "Simplifiez vos tâches et vos courses avec une application PWA tout-en-un de gestion de listes"
 		}
@@ -91,11 +101,11 @@
 		},
 		"exp2": {
 			"title": "Développeur d'Applications Mobiles - Technologie PWA",
-			"description": "Conception et développement d'applications mobiles pour iOS et Android en utilisant React Native et PWA."
+			"description": "Conception et développement d'applications web progressives (PWA) pour mobile et desktop."
 		},
 		"exp3": {
 			"title": "Projet de Développement d'Application en Freelance",
-			"description": "Direction du développement d'une application mobile pour un client, du concept initial au déploiement sur les stores."
+			"description": "Direction du développement d'une application web pour un client, du concept initial au déploiement."
 		},
 		"exp4": {
 			"title": "Développeur Frontend & Backend Principal",
@@ -109,18 +119,22 @@
 			"description": "Nous collaborerons pour définir les objectifs de votre site web, votre public cible et les fonctionnalités clés. Nous discuterons de la structure du site, de la navigation et des exigences de contenu."
 		},
 		"phase2": {
-			"title": "Développement & Mise à Jour des Progrès",
+			"title": "Développement & Suivi d'avancement",
 			"description": "Une fois que nous sommes d'accord sur le plan, je lance ma playlist lofi et je plonge dans le code. Des premières esquisses au code poli, je vous tiens informé à chaque étape."
 		},
 		"phase3": {
-			"title": "Développement & Lancement",
-			"description": "C'est là que la magie opère ! Sur la base du design approuvé, je traduirai tout en code fonctionnel, construisant votre site web de A à Z."
+			"title": "Lancement & Suivi",
+			"description": "C'est là que la magie opère ! Sur la base du design approuvé, je traduirai tout en code fonctionnel, construisant votre site web de A à Z, puis je vous accompagne après le lancement."
 		}
 	},
 	"footer": {
-		"heading": "Prêt à faire de votre projet une Réalité ?",
+		"heading": "Prêt à faire de votre projet une réalité ?",
 		"description": "Contactez-moi dès aujourd'hui et discutons de la façon dont je peux vous aider à atteindre vos objectifs.",
 		"cta": "Contactez-moi",
 		"copyright": "Copyright © 2026 Mathieux's. Tous droits réservés."
+	},
+	"meta": {
+		"title": "Portfolio de Mathieux",
+		"description": "Portfolio de Mathieux, développeur web et créateur de petits programmes : LivePaper, anime-sama-cli-api, ListMe et plus."
 	}
 }

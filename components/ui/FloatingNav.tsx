@@ -1,13 +1,8 @@
 "use client";
-import {
-	AnimatePresence,
-	motion,
-	useMotionValueEvent,
-	useScroll,
-} from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { type JSX, useState } from "react";
+import type { JSX } from "react";
 import { Link as IntlLink } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
 
@@ -23,31 +18,12 @@ export const FloatingNav = ({
 	className?: string;
 }) => {
 	const t = useTranslations("nav");
-	const { scrollYProgress } = useScroll();
 
-	// set true for the initial state so that nav bar is visible in the hero section
-	const [visible, setVisible] = useState(true);
-
-	useMotionValueEvent(scrollYProgress, "change", (current) => {
-		// Check if current is not undefined and is a number
-		if (typeof current === "number") {
-			const direction = current! - scrollYProgress.getPrevious()!;
-
-			if (scrollYProgress.get() < 0.05) {
-				// also set true for the initial state
-				setVisible(true);
-			} else {
-				if (direction < 0) {
-					setVisible(true);
-				} else {
-					setVisible(false);
-				}
-			}
-		}
-	});
+	// The nav stays visible at all times so it remains reachable while scrolling.
+	const visible = true;
 
 	return (
-		<AnimatePresence mode='wait'>
+		<AnimatePresence mode="wait">
 			<motion.div
 				initial={{
 					opacity: 1,
@@ -72,23 +48,20 @@ export const FloatingNav = ({
 				}}
 			>
 				{navItems.map(
-					(
-						navItem: { name: string; link: string; icon?: JSX.Element },
-						idx: number,
-					) => {
+					(navItem: { name: string; link: string; icon?: JSX.Element }) => {
 						const LinkComponent = navItem.link.startsWith("#")
 							? Link
 							: IntlLink;
 						return (
 							<LinkComponent
-								key={`link=${idx}`}
+								key={navItem.link}
 								href={navItem.link}
 								className={cn(
 									"relative text-neutral-50 items-center  flex space-x-1 dark:hover:text-neutral-300 hover:text-neutral-500",
 								)}
 							>
-								<span className='block sm:hidden'>{navItem.icon}</span>
-								<span className=' text-sm cursor-pointer!'>
+								<span className="block sm:hidden">{navItem.icon}</span>
+								<span className=" text-sm cursor-pointer!">
 									{t(
 										navItem.name.toLowerCase() as
 											| "about"

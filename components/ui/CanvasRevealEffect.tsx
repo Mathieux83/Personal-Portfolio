@@ -25,7 +25,7 @@ export const CanvasRevealEffect = ({
 }) => {
 	return (
 		<div className={cn("h-full relative bg-white w-full", containerClassName)}>
-			<div className='h-full w-full'>
+			<div className="h-full w-full">
 				<DotMatrix
 					colors={colors ?? [[0, 255, 255]]}
 					dotSize={dotSize ?? 3}
@@ -42,7 +42,7 @@ export const CanvasRevealEffect = ({
 				/>
 			</div>
 			{showGradient && (
-				<div className='absolute inset-0 bg-linear-to-t from-gray-950 to-84%' />
+				<div className="absolute inset-0 bg-linear-to-t from-gray-950 to-84%" />
 			)}
 		</div>
 	);
@@ -203,36 +203,40 @@ const ShaderMaterial = ({
 		}
 		lastFrameTime = timestamp;
 
-		// eslint-disable-next-line @typescript-eslint/no-explicit-any
-		const material: any = ref.current.material;
-		const timeLocation = material.uniforms.u_time;
-		timeLocation.value = timestamp; // Assign the timestamp to the uniform
+		const material = ref.current.material;
+		if (!(material instanceof THREE.ShaderMaterial)) return;
+		material.uniforms.u_time.value = timestamp;
 	});
 
 	const getUniforms = useMemo(() => {
-		// eslint-disable-next-line @typescript-eslint/no-explicit-any
-		const preparedUniforms: any = {};
+		const preparedUniforms: Record<string, THREE.IUniform & { type?: string }> =
+			{};
 
 		for (const uniformName in uniforms) {
-			// eslint-disable-next-line @typescript-eslint/no-explicit-any
-			const uniform: any = uniforms[uniformName];
+			const uniform = uniforms[uniformName];
 
 			switch (uniform.type) {
 				case "uniform1f":
-					preparedUniforms[uniformName] = { value: uniform.value, type: "1f" };
+					preparedUniforms[uniformName] = {
+						value: uniform.value as number,
+						type: "1f",
+					};
 					break;
 				case "uniform3f":
 					preparedUniforms[uniformName] = {
-						value: new THREE.Vector3().fromArray(uniform.value),
+						value: new THREE.Vector3().fromArray(uniform.value as number[]),
 						type: "3f",
 					};
 					break;
 				case "uniform1fv":
-					preparedUniforms[uniformName] = { value: uniform.value, type: "1fv" };
+					preparedUniforms[uniformName] = {
+						value: uniform.value as number[],
+						type: "1fv",
+					};
 					break;
 				case "uniform3fv":
 					preparedUniforms[uniformName] = {
-						value: uniform.value.map((v: number[]) =>
+						value: (uniform.value as number[][]).map((v) =>
 							new THREE.Vector3().fromArray(v),
 						),
 						type: "3fv",
@@ -240,7 +244,7 @@ const ShaderMaterial = ({
 					break;
 				case "uniform2f":
 					preparedUniforms[uniformName] = {
-						value: new THREE.Vector2().fromArray(uniform.value),
+						value: new THREE.Vector2().fromArray(uniform.value as number[]),
 						type: "2f",
 					};
 					break;
@@ -285,17 +289,16 @@ const ShaderMaterial = ({
 	}, [source, getUniforms]);
 
 	return (
-		// eslint-disable-next-line @typescript-eslint/no-explicit-any
-		<mesh ref={ref as any}>
+		<mesh ref={ref}>
 			<planeGeometry args={[2, 2]} />
-			<primitive object={material} attach='material' />
+			<primitive object={material} attach="material" />
 		</mesh>
 	);
 };
 
 const Shader: React.FC<ShaderProps> = ({ source, uniforms, maxFps = 60 }) => {
 	return (
-		<Canvas className='absolute inset-0  h-full w-full'>
+		<Canvas className="absolute inset-0  h-full w-full">
 			<ShaderMaterial source={source} uniforms={uniforms} maxFps={maxFps} />
 		</Canvas>
 	);
