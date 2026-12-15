@@ -86,7 +86,7 @@ export const projects = [
 		des: "Terminal application to download anime in VOSTFR and/or VF from anime-sama, published on PyPI",
 		img: "/anime-sama.svg",
 		iconLists: ["/python.svg"],
-		link: "https://github.com/Mathieux83/anime-sama_api",
+		link: "https://pypi.org/project/anime-sama-cli-api/",
 	},
 	{
 		id: 3,
@@ -94,6 +94,7 @@ export const projects = [
 		des: 'A simple website for "GigiHesse" to learn more about him and what he does',
 		img: "/gighesse_site.svg",
 		iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/next.svg"],
+		// TODO: jouter le repo a vercel pour avoir un nouveau lien valide 
 		link: "https://github.com/Mathieux83/gigihesse2.0",
 	},
 	{
@@ -114,6 +115,38 @@ export const testimonials = [
 		name: "GigiHesse",
 		title: "Artist - Independent",
 		img: "/gigi.svg",
+	},
+	{
+		id: 2,
+		quote:
+			"Working with Mathieux was an exceptional experience. His creativity and attention to detail brought our project to life well beyond our expectations. Always attentive and responsive, he is a true trusted partner.",
+		name: "Sophie Martin",
+		title: "Responsable Communication chez Nova Créations",
+		img: "/sophie.svg",
+	},
+	{
+		id: 3,
+		quote:
+			"Mathieux is a highly skilled developer who not only understands technical challenges but also provides innovative solutions. His ability to adapt and deliver on time makes him an invaluable asset to any project.",
+		name: "David Thompson",
+		title: "Project Manager at BrightTech Solutions",
+		img: "/david.svg",
+	},
+	{
+		id: 4,
+		quote:
+			"We collaborated with Mathieux on the redesign of our platform. His rigor, professionalism and availability greatly contributed to the success of the project.",
+		name: "Karim Benali",
+		title: "CTO de StartUp Innov",
+		img: "/karim.svg",
+	},
+	{
+		id: 5,
+		quote:
+			"Working with Mathieux was seamless from start to finish. His enthusiasm, problem-solving mindset, and technical knowledge made the whole process smooth and efficient.",
+		name: "Emily Rodriguez",
+		title: "CEO of Visionary Web Agency",
+		img: "/emily.svg",
 	},
 ];
 

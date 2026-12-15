@@ -48,8 +48,8 @@ export const BentoGridItem = ({
 	titleClassName?: string;
 	spareImg?: string;
 }) => {
-	const leftLists = ["ReactJS", "Express", "Typescript", "Rust"];
-	const rightLists = ["VueJS", "NuxtJS", "GraphQL", "Python"];
+	const leftLists = [" ", "JavaScript", "ReactJS", "Express", "Typescript", "Rust",];
+	const rightLists = [ "Tailwind CSS", "MongoDB", "VueJS",  "GraphQL", "Python", " ",];
 
 	const [textToCopy] = useState("car.math@live.fr");
 	const [copied, setCopied] = useState(false);
@@ -183,11 +183,11 @@ export const BentoGridItem = ({
 					{/* Tech stack list div */}
 					{id === 3 && (
 						<>
-							<div className="font-sans font-extralight md:max-w-32 md:text-xs lg:text-base text-sm text-[#C1C2D3] z-10">
+							<div className="font-sans font-extralight md:max-w-40 md:text-xs lg:text-base text-sm text-[#C1C2D3] z-10 md:text-center">
 								{t("item3.description")}
 							</div>
 							<div
-								className={`font-sans text-lg lg:text-3xl max-w-96 font-bold z-10`}
+								className={`font-sans text-lg lg:text-3xl max-w-96 font-bold z-10 md:max-w-35 md:text-center`}
 							>
 								{t("item3.title")}
 							</div>
@@ -197,7 +197,7 @@ export const BentoGridItem = ({
 									{leftLists.map((item, i) => (
 										<span
 											key={i}
-											className="lg:py-2.5 lg:px-3 py-2 px-3 text-xs lg:text-base opacity-50 lg:opacity-100 rounded-lg text-center bg-[#10132E]"
+											className="lg:py-2.5 lg:px-3 py-2 px-3 text-xs lg:text-lg opacity-50 lg:opacity-100 rounded-lg text-center bg-[#10132E]"
 										>
 											{item}
 										</span>
@@ -207,7 +207,7 @@ export const BentoGridItem = ({
 									{rightLists.map((item, i) => (
 										<span
 											key={i}
-											className="lg:py-2.5 lg:px-3 py-2 px-3 text-xs lg:text-base opacity-50 lg:opacity-100 rounded-lg text-center bg-[#10132E]"
+											className="lg:py-2.5 lg:px-3 py-2 px-3 text-xs lg:text-lg opacity-50 lg:opacity-100 rounded-lg text-center bg-[#10132E]"
 										>
 											{item}
 										</span>
