@@ -177,6 +177,7 @@ export const BackgroundGradientAnimation = ({
 
 				{interactive && (
 					<div
+						aria-hidden="true"
 						ref={interactiveRef}
 						onMouseMove={handleMouseMove}
 						className={cn(

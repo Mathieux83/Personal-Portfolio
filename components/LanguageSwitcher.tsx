@@ -24,12 +24,12 @@ export default function LanguageSwitcher() {
 	};
 
 	return (
-		<div
-			role="group"
+		<fieldset
 			className="relative flex items-center gap-1 p-1 rounded-full bg-black-100 border border-slate-700 backdrop-blur-lg"
 			onMouseEnter={() => setIsHovered(true)}
 			onMouseLeave={() => setIsHovered(false)}
 		>
+			<legend className="sr-only">Language / Langue</legend>
 			{/* English Button */}
 			<button
 				type="button"
@@ -72,6 +72,6 @@ export default function LanguageSwitcher() {
 			{isHovered && (
 				<div className="absolute inset-0 rounded-full bg-linear-to-r from-purple-500/20 to-cyan-500/20 blur-xl animate-pulse" />
 			)}
-		</div>
+		</fieldset>
 	);
 }

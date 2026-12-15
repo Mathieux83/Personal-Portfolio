@@ -55,11 +55,13 @@ const RecentProjects = () => {
 											translateZ={20}
 											className="flex items-center justify-center "
 										>
-											{iconLists.map((icon, id) => (
+											{iconLists.map((icon, iconIndex) => (
 												<div
-													key={id}
+													key={icon}
 													className="border border-white/20 rounded-full bg-black/70 p-2 flex justify-center items-center lg:w-10 lg:h-10 h-8 w-8"
-													style={{ transform: `translateX(-${5 * id * 2}px)` }}
+													style={{
+														transform: `translateX(-${5 * iconIndex * 2}px)`,
+													}}
 												>
 													<Image
 														src={icon}

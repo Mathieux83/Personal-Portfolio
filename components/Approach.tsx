@@ -68,7 +68,20 @@ const Card = ({
 	const [hovered, setHovered] = React.useState(false);
 	const isTouchRef = React.useRef(false);
 	return (
+		// biome-ignore lint/a11y/useSemanticElements: carte contenant un titre et un badge bouton imbriqué — un élément <button> serait du HTML invalide ; le rôle + clavier donnent l'équivalent accessible
 		<div
+			role="button"
+			tabIndex={0}
+			aria-pressed={hovered}
+			aria-label={title}
+			onFocus={() => setHovered(true)}
+			onBlur={() => setHovered(false)}
+			onKeyDown={(e) => {
+				if (e.key === "Enter" || e.key === " ") {
+					e.preventDefault();
+					setHovered((s) => !s);
+				}
+			}}
 			onMouseEnter={() => setHovered(true)}
 			onMouseLeave={() => setHovered(false)}
 			onTouchStart={() => {
@@ -84,7 +97,7 @@ const Card = ({
 				}
 				setHovered((s) => !s);
 			}}
-			className="border border-black/20 group/canvas-card flex items-center justify-center dark:border-white/20  max-w-sm w-full mx-auto p-4 relative lg:h-140 rounded-3xl "
+			className="border border-black/20 group/canvas-card flex items-center justify-center dark:border-white/20  max-w-sm w-full mx-auto p-4 relative lg:h-140 rounded-3xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
 			style={{
 				background: "rgb(4,7,29)",
 				backgroundColor:

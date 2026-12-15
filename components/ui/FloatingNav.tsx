@@ -48,16 +48,13 @@ export const FloatingNav = ({
 				}}
 			>
 				{navItems.map(
-					(
-						navItem: { name: string; link: string; icon?: JSX.Element },
-						idx: number,
-					) => {
+					(navItem: { name: string; link: string; icon?: JSX.Element }) => {
 						const LinkComponent = navItem.link.startsWith("#")
 							? Link
 							: IntlLink;
 						return (
 							<LinkComponent
-								key={`link=${idx}`}
+								key={navItem.link}
 								href={navItem.link}
 								className={cn(
 									"relative text-neutral-50 items-center  flex space-x-1 dark:hover:text-neutral-300 hover:text-neutral-500",

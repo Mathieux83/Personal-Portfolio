@@ -208,9 +208,9 @@ export const BentoGridItem = ({
 							<div className="flex gap-1 lg:gap-5 w-fit absolute -right-3 lg:-right-2">
 								{/* tech stack lists */}
 								<div className="flex flex-col gap-2 md:gap-2 lg:gap-3">
-									{leftLists.map((item, i) => (
+									{leftLists.map((item) => (
 										<span
-											key={i}
+											key={item}
 											className="lg:py-2.5 lg:px-3 py-2 px-3 text-xs lg:text-lg opacity-50 lg:opacity-100 rounded-lg text-center bg-[#10132E]"
 										>
 											{item}
@@ -218,9 +218,9 @@ export const BentoGridItem = ({
 									))}
 								</div>
 								<div className="flex flex-col gap-2 md:gap-2 lg:gap-3">
-									{rightLists.map((item, i) => (
+									{rightLists.map((item) => (
 										<span
-											key={i}
+											key={item}
 											className="lg:py-2.5 lg:px-3 py-2 px-3 text-xs lg:text-lg opacity-50 lg:opacity-100 rounded-lg text-center bg-[#10132E]"
 										>
 											{item}

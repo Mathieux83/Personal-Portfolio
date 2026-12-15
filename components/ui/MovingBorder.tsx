@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 import {
 	motion,
@@ -23,13 +22,12 @@ export function Button({
 }: {
 	borderRadius?: string;
 	children: React.ReactNode;
-	as?: any;
+	as?: React.ElementType;
 	containerClassName?: string;
 	borderClassName?: string;
 	duration?: number;
 	className?: string;
-	[key: string]: any;
-}) {
+} & React.ButtonHTMLAttributes<HTMLButtonElement>) {
 	return (
 		<Component
 			className={cn(
@@ -81,9 +79,8 @@ export const MovingBorder = ({
 	duration?: number;
 	rx?: string;
 	ry?: string;
-	[key: string]: any;
-}) => {
-	const pathRef = useRef<any>(null);
+} & Omit<React.SVGProps<SVGSVGElement>, "children" | "rx" | "ry">) => {
+	const pathRef = useRef<SVGRectElement>(null);
 	const progress = useMotionValue<number>(0);
 
 	useAnimationFrame((time) => {
@@ -108,6 +105,7 @@ export const MovingBorder = ({
 	return (
 		<>
 			<svg
+				aria-hidden="true"
 				xmlns="http://www.w3.org/2000/svg"
 				preserveAspectRatio="none"
 				className="absolute h-full w-full"
