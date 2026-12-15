@@ -63,6 +63,10 @@
 		"project4": {
 			"title": "ListMe - Application PWA",
 			"description": "Simplifiez vos tâches et vos courses avec une application PWA tout-en-un de gestion de listes"
+		},
+		"project5": {
+			"title": "Ytap - Lecteur YouTube en terminal",
+			"description": "Recherchez et écoutez YouTube en audio depuis le terminal avec mpv ou VLC, publié sur PyPI"
 		}
 	},
 	"testimonials": {
@@ -135,6 +139,6 @@
 	},
 	"meta": {
 		"title": "Portfolio de Mathieux",
-		"description": "Portfolio de Mathieux, développeur web et créateur de petits programmes : LivePaper, anime-sama-cli-api, ListMe et plus."
+		"description": "Portfolio de Mathieux, développeur web et créateur de petits programmes : LivePaper, anime-sama-cli-api, Ytap, ListMe et plus."
 	}
 }

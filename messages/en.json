@@ -63,6 +63,10 @@
 		"project4": {
 			"title": "ListMe - PWA Application",
 			"description": "Simplify your shopping with an all-in-one shopping list management PWA app"
+		},
+		"project5": {
+			"title": "Ytap - YouTube Terminal Player",
+			"description": "Search YouTube and play audio from the terminal with mpv or VLC, published on PyPI"
 		}
 	},
 	"testimonials": {
@@ -116,6 +120,6 @@
 	},
 	"meta": {
 		"title": "Mathieux's Portfolio",
-		"description": "Mathieux's portfolio: web development and small programs — LivePaper, anime-sama-cli-api, ListMe and more."
+		"description": "Mathieux's portfolio: web development and small programs — LivePaper, anime-sama-cli-api, Ytap, ListMe and more."
 	}
 }
