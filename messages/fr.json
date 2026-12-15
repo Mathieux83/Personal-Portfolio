@@ -50,11 +50,11 @@
 		"check": "Voir le projet",
 		"project1": {
 			"title": "LivePaper - Fond d'écran animé pour Windows",
-			"description": "Application de fond d'écran animé pour Windows développée en Rust : bibliothèque, rotation, pause intelligente en plein écran et icône dans la zone de notification"
+			"description": "Application de fond d'écran animé pour Windows développée en Rust."
 		},
 		"project2": {
 			"title": "anime-sama-cli-api - CLI Python",
-			"description": "Application en terminal pour télécharger des animes en VOSTFR et/ou en VF depuis anime-sama, publiée sur PyPI"
+			"description": "Application en terminal pour télécharger des animes depuis anime-sama, publiée sur PyPI"
 		},
 		"project3": {
 			"title": "GigiHesse 2.0 - Site Web",
