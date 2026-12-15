@@ -17,35 +17,36 @@ const RecentProjects = () => {
 			/>
 			{/* A selection of <span className='text-rose-300 '>Recent Projects</span> */}
 			{/* </h1> */}
-			<div className="flex flex-wrap items-center justify-center p-4 gap-6 md:gap-25 lg:gap-32 mt-10 lg:mt-15">
+			<div className="flex flex-wrap items-stretch justify-center p-4 gap-8 mt-10">
 				{projects.map(({ id, img, iconLists, link }) => (
 					<div key={id}>
-						<div className="lg:min-h-130 h-100 flex items-center justify-center sm:w-96 w-[80vw]">
+						<div className="h-full flex sm:w-96 w-[80vw]">
 							<CardContainer className="inter-var ">
-								<CardBody className="relative group/card hover:shadow-2xl hover:shadow-emerald-500/10 bg-[url('/bg.png')] bg-cover border-white/10 w-auto sm:w-120 h-auto rounded-xl p-6 border">
+								<CardBody className="relative group/card hover:shadow-2xl hover:shadow-emerald-500/10 bg-[url('/bg.png')] bg-cover border-white/10 w-full h-full rounded-xl p-6 border flex flex-col">
 									<CardItem
 										translateZ="50"
-										className="font-bold lg:text-xl md:text-md text-base line-clamp-1"
+										className="font-bold lg:text-xl md:text-md text-base line-clamp-2 min-h-[3.5rem]"
 									>
 										<div>{t(`project${id}.title`)}</div>
 									</CardItem>
 									<CardItem
 										// as='p'
 										translateZ="60"
-										className="text-sm mt-2 lg:text-lg lg:font-normal font-light line-clamp-2"
+										className="text-sm mt-2 lg:text-lg lg:font-normal font-light line-clamp-3 min-h-[4.5rem]"
 									>
 										<div>{t(`project${id}.description`)}</div>
 									</CardItem>
-									<CardItem translateZ="100" className="w-full lg:mt-0.5">
-										<Image
-											src={img}
-											height="1000"
-											width="1000"
-											className="h-full w-full object-cover rounded-xl group-hover/card:shadow-xl"
-											alt="thumbnail"
-										/>
+									<CardItem translateZ="100" className="w-full mt-4">
+										<div className="relative w-full aspect-[16/10] overflow-hidden rounded-xl">
+											<Image
+												src={img}
+												fill
+												className="object-cover group-hover/card:shadow-xl"
+												alt="thumbnail"
+											/>
+										</div>
 									</CardItem>
-									<div className="flex justify-between items-center mt-2 mb-3  ">
+									<div className="flex justify-between items-center mt-auto pt-4">
 										{/* <div className='flex justify-between items-center lg:mt-15 mt-5'> */}
 										<CardItem
 											translateZ={20}
