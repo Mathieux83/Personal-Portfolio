@@ -17,14 +17,14 @@ const RecentProjects = () => {
 			/>
 			{/* A selection of <span className='text-rose-300 '>Recent Projects</span> */}
 			{/* </h1> */}
-			<div className="grid grid-cols-1 md:grid-cols-2 md:gap-8 md:mt-10 max-w-6xl md:mx-auto px-4">
+			<div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-8 mt-10 max-w-6xl md:mx-auto px-4">
 				{projects.map(({ id, img, iconLists, link }) => (
 					<div key={id}>
 						<div className="h-full flex w-full ">
-							<CardContainer className="inter-var md:mt-50 mt-30">
+							<CardContainer className="inter-var h-full w-full" containerClassName="py-0 h-full w-full">
 								<CardBody
 									className="relative group/card hover:shadow-2xl hover:shadow-emerald-500/10 bg-[url('/bg.png')] bg-cover
-								 border-white/10 w-full h-full rounded-xl p-6 border flex flex-col -mb-30 -mt-30 md:-mb-45 md:-mt-45 "
+								 border-white/10 w-full h-full rounded-xl p-6 border flex flex-col"
 								>
 									<CardItem
 										translateZ="50"
