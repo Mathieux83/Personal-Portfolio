@@ -34,7 +34,16 @@
 	},
 	"overrides": [
 		{
-			"includes": ["public/**", "components/ui/svg/**"],
+			"includes": [
+				"public/p1.svg",
+				"public/p2.svg",
+				"public/p3.svg",
+				"public/p4.svg",
+				"public/ListMe.svg",
+				"public/grid.svg",
+				"public/b1.svg",
+				"public/gighesse_site.svg"
+			],
 			"linter": {
 				"rules": {
 					"a11y": {
