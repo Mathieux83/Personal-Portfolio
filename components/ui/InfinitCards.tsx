@@ -27,6 +27,7 @@ export const InfiniteMovingCards = ({
 	const containerRef = React.useRef<HTMLDivElement>(null);
 	const scrollerRef = React.useRef<HTMLUListElement>(null);
 	const [start, setStart] = useState(false);
+	const [touchPaused, setTouchPaused] = useState(false);
 
 	useEffect(() => {
 		function addAnimation() {
@@ -80,6 +81,9 @@ export const InfiniteMovingCards = ({
 	return (
 		<div
 			ref={containerRef}
+			onTouchStart={() => setTouchPaused(true)}
+			onTouchEnd={() => setTouchPaused(false)}
+			onTouchCancel={() => setTouchPaused(false)}
 			className={cn(
 				// max-w-7xl to w-screen
 				"scroller relative z-20 w-screen overflow-hidden mask-[linear-gradient(to_right,transparent,white_20%,white_80%,transparent)]",
@@ -93,6 +97,7 @@ export const InfiniteMovingCards = ({
 					" flex min-w-full shrink-0 gap-16 py-4 w-max flex-nowrap",
 					start && "animate-scroll",
 					pauseOnHover && "hover:[animation-play-state:paused]",
+					touchPaused && "[animation-play-state:paused]",
 				)}
 			>
 				{items.map((item) => (

@@ -66,7 +66,6 @@ const Card = ({
 	des: string;
 }) => {
 	const [hovered, setHovered] = React.useState(false);
-	const isTouchRef = React.useRef(false);
 	return (
 		// biome-ignore lint/a11y/useSemanticElements: carte contenant un titre et un badge bouton imbriqué — un élément <button> serait du HTML invalide ; le rôle + clavier donnent l'équivalent accessible
 		<div
@@ -82,22 +81,18 @@ const Card = ({
 					setHovered((s) => !s);
 				}
 			}}
-			onMouseEnter={() => setHovered(true)}
-			onMouseLeave={() => setHovered(false)}
-			onTouchStart={() => {
-				// mark touch and enable hovered state for touch devices
-				isTouchRef.current = true;
-				setHovered(true);
+			onPointerEnter={(e) => {
+				if (e.pointerType === "mouse") setHovered(true);
 			}}
-			onClick={() => {
-				// prevent double-toggle when a touch event already triggered
-				if (isTouchRef.current) {
-					isTouchRef.current = false;
-					return;
-				}
+			onPointerLeave={(e) => {
+				if (e.pointerType === "mouse") setHovered(false);
+			}}
+			onClick={(e) => {
+				// tactile : un tap révèle, un second tap referme
+				if (e.detail === 0) return; // activation clavier gérée par onKeyDown
 				setHovered((s) => !s);
 			}}
-			className="border border-black/20 group/canvas-card flex items-center justify-center dark:border-white/20  max-w-sm w-full mx-auto p-4 relative lg:h-140 rounded-3xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
+			className="border border-black/20 group/canvas-card flex items-center justify-center dark:border-white/20  max-w-sm w-full mx-auto p-4 relative h-105 lg:h-140 rounded-3xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
 			style={{
 				background: "rgb(4,7,29)",
 				backgroundColor:
@@ -123,26 +118,22 @@ const Card = ({
 
 			<div className="relative z-20 px-10">
 				<div
-					className={`text-center absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] transition duration-200 min-w-40 mx-auto hidden lg:flex items-center justify-center ${
+					className={`text-center absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] transition duration-200 min-w-40 mx-auto flex items-center justify-center ${
 						hovered ? "-translate-y-4 opacity-0" : "opacity-100"
 					}`}
 				>
 					{icon}
 				</div>
 				<h2
-					className={`dark:text-white text-center text-3xl relative z-10 text-black mt-4 font-bold transition duration-200 ${
-						hovered
-							? "opacity-100 text-white -translate-y-2"
-							: "opacity-100 lg:opacity-0"
+					className={`text-white text-center text-3xl relative z-10 mt-4 font-bold transition duration-200 ${
+						hovered ? "opacity-100 text-white -translate-y-2" : "opacity-0"
 					}`}
 				>
 					{title}
 				</h2>
 				<p
 					className={`text-sm relative z-10 mt-4 text-center transition duration-200 ${
-						hovered
-							? "opacity-100 text-white -translate-y-2"
-							: "opacity-100 lg:opacity-0"
+						hovered ? "opacity-100 text-white -translate-y-2" : "opacity-0"
 					}`}
 					style={{ color: "#E4ECFF" }}
 				>
