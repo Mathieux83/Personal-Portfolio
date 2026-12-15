@@ -76,7 +76,7 @@ export const projects = [
 		id: 1,
 		title: "LivePaper - Animated Wallpaper for Windows",
 		des: "Animated wallpaper app for Windows built in Rust: library, rotation, smart pause on fullscreen and system tray integration",
-		img: "/livepaper.png",
+		img: "/livepaper.jpg",
 		iconLists: ["/rust.svg"],
 		link: "https://github.com/Mathieux83/LivePaper/releases/tag/v0.3.0",
 	},
