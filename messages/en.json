@@ -57,14 +57,10 @@
 			"description": "Terminal application to download anime in VOSTFR and/or VF from anime-sama, published on PyPI"
 		},
 		"project3": {
-			"title": "Liste-Courses - Web Application",
-			"description": "Web application to manage and organize shopping lists"
-		},
-		"project4": {
 			"title": "GigiHesse 2.0 - Website",
 			"description": "A simple website for \"GigiHesse\" to learn more about him and what he does"
 		},
-		"project5": {
+		"project4": {
 			"title": "ListMe - PWA Application",
 			"description": "Simplify your shopping with an all-in-one shopping list management PWA app"
 		}

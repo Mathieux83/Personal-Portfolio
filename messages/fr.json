@@ -57,14 +57,10 @@
 			"description": "Application en terminal pour télécharger des animes en VOSTFR et/ou en VF depuis anime-sama, publiée sur PyPI"
 		},
 		"project3": {
-			"title": "Liste-Courses - Application Web",
-			"description": "Application web pour gérer et organiser ses listes de courses"
-		},
-		"project4": {
 			"title": "GigiHesse 2.0 - Site Web",
 			"description": "Un site simple pour \"GigiHesse\" pour en savoir plus sur lui et ce qu'il fait"
 		},
-		"project5": {
+		"project4": {
 			"title": "ListMe - Application PWA",
 			"description": "Simplifiez vos tâches et vos courses avec une application PWA tout-en-un de gestion de listes"
 		}
