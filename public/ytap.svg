@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="473" viewBox="0 0 900 473">
+  <title>Ytap preview</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10131f"/>
+      <stop offset="1" stop-color="#1b1030"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff5c8a"/>
+      <stop offset="1" stop-color="#ff2e4d"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="473" fill="url(#bg)"/>
+  <rect x="70" y="55" width="760" height="363" rx="14" fill="#0b0e17" stroke="#2a2f45" stroke-width="2"/>
+  <rect x="70" y="55" width="760" height="44" rx="14" fill="#151a2c"/>
+  <rect x="70" y="85" width="760" height="14" fill="#151a2c"/>
+  <circle cx="100" cy="77" r="7" fill="#ff5f57"/>
+  <circle cx="126" cy="77" r="7" fill="#febc2e"/>
+  <circle cx="152" cy="77" r="7" fill="#28c840"/>
+  <text x="450" y="84" text-anchor="middle" font-family="monospace" font-size="16" fill="#8b93b8">ytap</text>
+  <g font-family="monospace" font-size="21">
+    <text x="105" y="145" fill="#7ee787">$ ytap</text>
+    <text x="105" y="190" fill="#e6edf3">=== YouTube Audio Player ===</text>
+    <text x="105" y="228" fill="#a5d6ff">1. Search for a video</text>
+    <text x="105" y="262" fill="#a5d6ff">2. Search for a playlist</text>
+    <text x="105" y="296" fill="#a5d6ff">3. Help</text>
+    <text x="105" y="330" fill="#a5d6ff">4. Exit</text>
+    <text x="105" y="372" fill="#e6edf3">Now Playing: Chill House Mix</text>
+  </g>
+  <rect x="105" y="390" width="690" height="8" rx="4" fill="#2a2f45"/>
+  <rect x="105" y="390" width="150" height="8" rx="4" fill="url(#bar)"/>
+  <g font-family="monospace" font-size="17" fill="#8b93b8">
+    <text x="105" y="425">00:42 / 03:45</text>
+    <text x="795" y="425" text-anchor="end">22%</text>
+  </g>
+</svg>

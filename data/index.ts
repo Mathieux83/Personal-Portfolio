@@ -73,6 +73,14 @@ export const gridItems = [
 
 export const projects = [
 	{
+		id: 5,
+		title: "Ytap - YouTube Terminal Player",
+		des: "Search YouTube and play audio from the terminal with mpv or VLC, published on PyPI",
+		img: "/ytap.svg",
+		iconLists: ["/python.svg"],
+		link: "https://pypi.org/project/ytap/",
+	},
+	{
 		id: 1,
 		title: "LivePaper - Animated Wallpaper for Windows",
 		des: "Animated wallpaper app for Windows built in Rust: library, rotation, smart pause on fullscreen and system tray integration",
