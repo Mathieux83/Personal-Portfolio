@@ -48,9 +48,18 @@ const Footer = () => {
 				</Link>
 			</div>
 			<div className='flex mt-16 md:flex-row flex-col items-center justify-between'>
-				<p className='md:text-base text-sm md:font-normal font-light'>
-					{t("copyright")}
-				</p>
+				<div className='flex items-center gap-3'>
+					<Image
+						src='/mdev83.svg'
+						width={36}
+						height={36}
+						alt='Mdev83'
+						className='rounded-lg bg-white p-0.5'
+					/>
+					<p className='md:text-base text-sm md:font-normal font-light'>
+						{t("copyright")}
+					</p>
+				</div>
 				<div className='flex items-center md:gap-3 gap-6 mt-5 md:mt-0'>
 					{socialMedia.map((profile) => (
 						<div
