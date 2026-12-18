@@ -30,14 +30,14 @@ const RecentProjects = () => {
 										translateZ="50"
 										className="font-bold text-xl lg:text-2xl line-clamp-2 min-h-16"
 									>
-										<div>{t(`project${id}.title`)}</div>
+										{t(`project${id}.title`)}
 									</CardItem>
 									<CardItem
 										// as='p'
 										translateZ="60"
 										className="text-base mt-2 lg:text-lg font-light line-clamp-3 min-h-21"
 									>
-										<div>{t(`project${id}.description`)}</div>
+										{t(`project${id}.description`)}
 									</CardItem>
 									<CardItem translateZ="100" className="w-full mt-4">
 										<div className="relative w-full aspect-16/10 overflow-hidden rounded-xl">

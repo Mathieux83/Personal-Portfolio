@@ -69,8 +69,8 @@
 			"description": "Recherchez et écoutez YouTube en audio depuis le terminal avec mpv ou VLC, publié sur PyPI"
 		},
 		"project6": {
-			"title": "Leonida-Map-Tracker — Contributions open source (C++)",
-			"description": "2 PR mergées et des correctifs crédités dans 5 releases (1.14 à 1.23) : grille spatiale et sprites pré-rendus, −84 % de coût de rendu mesuré, diagnostic confirmé par le mainteneur."
+			"title": "Leonida-Map-Tracker — Contributions C++",
+			"description": "2 PR mergées, correctifs crédités en 5 releases (1.14 → 1.23) : −84 % de coût de rendu mesuré."
 		}
 	},
 	"testimonials": {
