@@ -67,6 +67,10 @@
 		"project5": {
 			"title": "Ytap - Lecteur YouTube en terminal",
 			"description": "Recherchez et écoutez YouTube en audio depuis le terminal avec mpv ou VLC, publié sur PyPI"
+		},
+		"project6": {
+			"title": "Leonida-Map-Tracker — Contributions open source (C++)",
+			"description": "2 PR mergées et des correctifs crédités dans 5 releases (1.14 à 1.23) : grille spatiale et sprites pré-rendus, −84 % de coût de rendu mesuré, diagnostic confirmé par le mainteneur."
 		}
 	},
 	"testimonials": {
@@ -139,6 +143,6 @@
 	},
 	"meta": {
 		"title": "Portfolio de Mathieux",
-		"description": "Portfolio de Mathieux, développeur web et créateur de petits programmes : LivePaper, anime-sama-cli-api, Ytap, ListMe et plus."
+		"description": "Portfolio de Mathieux, développeur web et créateur de petits programmes : contributions Leonida-Map-Tracker, LivePaper, Ytap, ListMe et plus."
 	}
 }

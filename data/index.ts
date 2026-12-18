@@ -73,6 +73,14 @@ export const gridItems = [
 
 export const projects = [
 	{
+		id: 6,
+		title: "Leonida-Map-Tracker - Open Source Contributions (C++)",
+		des: "2 merged PRs and fixes credited across 5 releases (1.14 to 1.23): spatial grid and pre-rendered sprites, -84% measured render cost",
+		img: "/leonida.svg",
+		iconLists: ["/cpp.svg", "/git.svg"],
+		link: "https://github.com/dimouch-design/Leonida-Map-Tracker",
+	},
+	{
 		id: 5,
 		title: "Ytap - YouTube Terminal Player",
 		des: "Search YouTube and play audio from the terminal with mpv or VLC, published on PyPI",
