@@ -83,7 +83,7 @@ export const projects = [
 	{
 		id: 5,
 		title: "Ytap - YouTube Terminal Player",
-		des: "Search YouTube and play audio from the terminal with mpv or VLC, published on PyPI",
+		des: "YouTube audio in the terminal (mpv/VLC), Windows/Linux: v3.4.0 on PyPI, 213 tests, Python 3.11-3.15.",
 		img: "/ytap.svg",
 		iconLists: ["/python.svg"],
 		link: "https://pypi.org/project/ytap/",
